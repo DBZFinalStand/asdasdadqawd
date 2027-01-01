@@ -3,15 +3,15 @@ local Players = game:GetService("Players")
 local me = Players.LocalPlayer
 
 local BLACKLIST = {
-	2793000357,
-	8481430369,
-	1478527414,
-	7601800752,
-	5827142972,
-	7967681847,
-	1462154556,
-	1374032067, --temp
-	1762023285, --temp
+	--2793000357,
+	--8481430369,
+	--1478527414,
+	--7601800752,
+	--5827142972,
+	--7967681847,
+	--1462154556,
+	--1374032067, --temp
+	--1762023285, --temp
 }
 
 local KICK_MSG = "temporary kick, DC: kamuworl"
